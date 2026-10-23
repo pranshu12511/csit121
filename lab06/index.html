@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Website Usability Evaluation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            background-color: #eef2f7;
+            color: #202938;
+            margin: 0;
+        }
+
+        header, footer {
+            background-color: #142644;
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 24px auto;
+            padding: 24px;
+            background-color: white;
+        }
+
+        h1 {
+            line-height: 1.3;
+        }
+
+        h2 {
+            color: #142644;
+            margin-top: 32px;
+        }
+
+        a {
+            color: #174ea6;
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #174ea6;
+            outline-offset: 4px;
+        }
+
+        figure {
+            margin: 24px 0;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        figcaption {
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NASA Website Usability Evaluation</h1>
+        <p>Prajin Chhantyal | CSIT121</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Website Name and URL</h2>
+            <p>
+                The website is NASA, the National Aeronautics and
+                Space Administration.
+                Its URL is
+                <a href="https://www.nasa.gov/">https://www.nasa.gov/</a>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Target Audience</h2>
+            <p>
+                NASA's website is intended for students, teachers,
+                researchers, and members of the public who are interested
+                in space and science. Visitors can learn about space
+                exploration, NASA missions, and scientific discoveries.
+            </p>
+        </section>
+
+        <section>
+            <h2>Website Organization</h2>
+            <p>
+                The homepage has a navigation bar at the top with an
+                Explore menu, a search box, News and Events, and
+                Multimedia. Below the navigation are featured updates
+                and large stories. For example, the homepage shows an
+                Artemis update and a feature about CHAPEA Mission 2.
+                This layout places featured information near the top
+                and provides menus for exploring other topics.
+            </p>
+        </section>
+
+        <section>
+            <h2>CRAP Design Principles</h2>
+            <p>
+                One principle NASA uses is contrast. The white navigation
+                text stands out against the dark navigation bar.
+                The red Mars Exploration button also stands out from
+                the surrounding image. These differences help draw
+                attention to links and important actions.
+            </p>
+            <p>
+                The site also uses proximity. The CHAPEA Mission 2
+                heading, description, and related button are grouped
+                together. Their placement helps visitors understand
+                that they belong to the same story.
+            </p>
+
+            <figure>
+                <img src="nasa.png"
+                     alt="NASA homepage with a dark navigation bar, an Artemis update, and a CHAPEA Mission 2 feature.">
+                <figcaption>
+                    Screenshot of the NASA homepage used for this evaluation.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Accessibility Audit Score</h2>
+            <p>
+                Accessibility Checker gave the NASA homepage a score of
+                54 out of 100 in this scan. It reported four critical
+                issue categories, 46 passed audits, and 22 audits
+                requiring manual review. The flagged issues included:
+            </p>
+            <ul>
+                <li>
+                    Focusable elements without appropriate interactive roles.
+                </li>
+                <li>
+                    Paragraphs styled as headings instead of proper
+                    heading elements.
+                </li>
+                <li>
+                    A missing level-one heading for the page's
+                    content hierarchy.
+                </li>
+                <li>
+                    Buttons without accessible text for assistive technologies.
+                </li>
+            </ul>
+            <p>
+                These results apply to the scanned homepage.
+                Automated results need manual review and do not
+                represent a complete evaluation of the entire website.
+            </p>
+
+            <figure>
+                <img src="audit.png"
+                     alt="Accessibility Checker results listing issues with interactive roles, heading markup, a level-one heading, and button text.">
+                <figcaption>
+                    Accessibility issues flagged during the homepage scan.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Effectiveness</h2>
+            <p>
+                The homepage supports its purpose by presenting space
+                news and mission information with descriptive headings.
+                Labels such as Mars Exploration explain what a link
+                is about and help visitors choose relevant content.
+                However, the flagged button labels and heading issues
+                could make it harder for people using assistive
+                technologies to understand and navigate the page.
+            </p>
+        </section>
+
+        <section>
+            <h2>Efficiency</h2>
+            <p>
+                The search box and navigation menus provide direct ways
+                to look for information. Featured stories are visible
+                near the top, reducing the need to search for those
+                updates. However, the large feature images take up
+                considerable screen space, so visitors may need to
+                scroll to find additional content.
+            </p>
+        </section>
+
+        <section>
+            <h2>Engagement</h2>
+            <p>
+                The large photographs and bold headings make the homepage
+                visually interesting. Mission stories give visitors
+                reasons to explore further. The space-related content
+                and imagery fit NASA's purpose. Some smaller text over
+                images could be easier to read with a more consistent
+                background behind it.
+            </p>
+        </section>
+
+        <section>
+            <h2>Recommendations for Improvement</h2>
+            <p>
+                NASA should review the accessibility issues identified
+                by the checker. A clear level-one heading and correctly
+                ordered heading elements would make the page structure
+                easier to understand. Every button should have a
+                descriptive accessible name, and focusable controls
+                should use appropriate interactive elements.
+            </p>
+            <p>
+                These changes should be tested with keyboard navigation
+                and a screen reader. I would also recommend placing
+                smaller text over a solid or darker background to
+                improve readability over photographs.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>NASA Usability Evaluation | CSIT121</p>
+    </footer>
+</body>
+</html>
