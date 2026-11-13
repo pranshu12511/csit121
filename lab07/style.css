@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f4f8;
+    color: #202a35;
+}
+
+header {
+    background-color: #183153;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    margin: 5px 12px;
+    padding: 6px;
+}
+
+nav a:hover {
+    background-color: #304f77;
+}
+
+main {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: white;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+}
+
+th,
+td {
+    border: 1px solid #65758b;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: #183153;
+    color: white;
+}
+
+tbody th {
+    background-color: #dce8f5;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 8px;
+}
+
+form {
+    max-width: 650px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #65758b;
+    border-radius: 4px;
+    font: inherit;
+}
+
+fieldset {
+    margin: 20px 0;
+    padding: 16px;
+    border: 1px solid #65758b;
+}
+
+legend {
+    font-weight: bold;
+}
+
+button {
+    background-color: #183153;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #304f77;
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
