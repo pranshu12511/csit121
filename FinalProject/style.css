@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2F2F2;
+    color: #244A73;
+    margin: 0;
+}
+header {
+    background-color: #244A73;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 15px;
+}
+
+nav a {
+    color: #244A73;
+    margin: 10px;
+    text-decoration: none;
+}
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: #244A73;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 768px) {
+    main img {
+        float: left;
+        margin-right: 20px;
+    }
+
+    main {
+        display: flow-root;
+    }
+}
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+footer {
+    background-image: url("cafe.jpg");
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #244A73;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #244A73;
+    color: white;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #244A73;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #244A73;
+    color: white;
+}
+nav a:hover, nav a:focus {
+    text-decoration: underline;
+    color: black;
+}
